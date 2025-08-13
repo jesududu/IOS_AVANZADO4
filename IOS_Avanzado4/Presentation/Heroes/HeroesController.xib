@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="HeroesController" customModule="DragonBall_iOS_Avanzado_B18" customModuleProvider="target">
+            <connections>
+                <outlet property="collectionView" destination="PPc-7T-vdR" id="zBx-oc-azX"/>
+                <outlet property="searchBar" destination="qPy-kk-LXT" id="WkX-dR-wfk"/>
+                <outlet property="segmentSorting" destination="j9M-Lv-zsd" id="82O-JO-IGV"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="PPc-7T-vdR">
+                    <rect key="frame" x="15" y="165.66666666666669" width="363" height="652.33333333333326"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Oz0-ml-IUs">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HvT-0c-zbp">
+                    <rect key="frame" x="333" y="64.666666666666671" width="50" height="35"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" image="power" catalog="system"/>
+                    <connections>
+                        <action selector="btnLogoutTapped:" destination="-1" eventType="touchUpInside" id="3mO-E7-THd"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Heroes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lLb-RB-Ajo">
+                    <rect key="frame" x="153.33333333333334" y="65.333333333333329" width="86.666666666666657" height="33.666666666666671"/>
+                    <fontDescription key="fontDescription" style="UICTFontTextStyleTitle1"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="j9M-Lv-zsd">
+                    <rect key="frame" x="15" y="66.666666666666671" width="81" height="32"/>
+                    <segments>
+                        <segment title="A-z"/>
+                        <segment title="Z-a"/>
+                    </segments>
+                    <connections>
+                        <action selector="changeSortingTapped:" destination="-1" eventType="valueChanged" id="ZQD-sl-GcU"/>
+                    </connections>
+                </segmentedControl>
+                <searchBar contentMode="redraw" translatesAutoresizingMaskIntoConstraints="NO" id="qPy-kk-LXT">
+                    <rect key="frame" x="0.0" y="104.66666666666669" width="393" height="56"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <connections>
+                        <outlet property="delegate" destination="-1" id="a2o-U2-9D2"/>
+                    </connections>
+                </searchBar>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="PPc-7T-vdR" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="15" id="3hR-hT-loH"/>
+                <constraint firstItem="qPy-kk-LXT" firstAttribute="top" secondItem="HvT-0c-zbp" secondAttribute="bottom" constant="5" id="5pQ-fR-eJ2"/>
+                <constraint firstItem="qPy-kk-LXT" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="81P-lH-TBJ"/>
+                <constraint firstItem="j9M-Lv-zsd" firstAttribute="centerY" secondItem="HvT-0c-zbp" secondAttribute="centerY" id="91e-t1-n2w"/>
+                <constraint firstItem="qPy-kk-LXT" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="HtI-97-u9v"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="PPc-7T-vdR" secondAttribute="trailing" constant="15" id="Oky-eN-2m4"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="HvT-0c-zbp" secondAttribute="trailing" constant="10" id="Qjq-yE-ehy"/>
+                <constraint firstItem="HvT-0c-zbp" firstAttribute="centerY" secondItem="lLb-RB-Ajo" secondAttribute="centerY" id="Rev-wq-w6F"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="PPc-7T-vdR" secondAttribute="bottom" id="WQi-la-vqh"/>
+                <constraint firstItem="PPc-7T-vdR" firstAttribute="top" secondItem="qPy-kk-LXT" secondAttribute="bottom" constant="5" id="XJi-0h-3Hn"/>
+                <constraint firstItem="lLb-RB-Ajo" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="6.3300000000000001" id="hfK-ES-YZm"/>
+                <constraint firstItem="j9M-Lv-zsd" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="15" id="p6G-88-qEg"/>
+                <constraint firstItem="lLb-RB-Ajo" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="vn5-N7-eiI"/>
+                <constraint firstItem="qPy-kk-LXT" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="w1F-Yv-ZmY"/>
+            </constraints>
+            <point key="canvasLocation" x="139.69465648854961" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="power" catalog="system" width="127" height="128"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

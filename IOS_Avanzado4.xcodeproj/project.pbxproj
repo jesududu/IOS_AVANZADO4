@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0163886C2E4CFD48001D8824 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 0163886B2E4CFD48001D8824 /* Kingfisher */; };
+		0163886F2E4CFD55001D8824 /* KeychainSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0163886E2E4CFD55001D8824 /* KeychainSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		016387E42E4CFC24001D8824 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -53,11 +58,6 @@
 			path = IOS_Avanzado4Tests;
 			sourceTree = "<group>";
 		};
-		016387F02E4CFC24001D8824 /* IOS_Avanzado4UITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = IOS_Avanzado4UITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,6 +65,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0163886F2E4CFD55001D8824 /* KeychainSwift in Frameworks */,
+				0163886C2E4CFD48001D8824 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,7 +92,6 @@
 			children = (
 				016387CC2E4CFC23001D8824 /* IOS_Avanzado4 */,
 				016387E62E4CFC24001D8824 /* IOS_Avanzado4Tests */,
-				016387F02E4CFC24001D8824 /* IOS_Avanzado4UITests */,
 				016387CB2E4CFC23001D8824 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -125,6 +126,8 @@
 			);
 			name = IOS_Avanzado4;
 			packageProductDependencies = (
+				0163886B2E4CFD48001D8824 /* Kingfisher */,
+				0163886E2E4CFD55001D8824 /* KeychainSwift */,
 			);
 			productName = IOS_Avanzado4;
 			productReference = 016387CA2E4CFC23001D8824 /* IOS_Avanzado4.app */;
@@ -166,9 +169,6 @@
 			dependencies = (
 				016387EF2E4CFC24001D8824 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				016387F02E4CFC24001D8824 /* IOS_Avanzado4UITests */,
-			);
 			name = IOS_Avanzado4UITests;
 			packageProductDependencies = (
 			);
@@ -208,6 +208,10 @@
 			);
 			mainGroup = 016387C12E4CFC23001D8824;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0163886A2E4CFD48001D8824 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				0163886D2E4CFD55001D8824 /* XCRemoteSwiftPackageReference "keychain-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 016387CB2E4CFC23001D8824 /* Products */;
 			projectDirPath = "";
@@ -294,7 +298,7 @@
 				INFOPLIST_FILE = IOS_Avanzado4/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -322,7 +326,7 @@
 				INFOPLIST_FILE = IOS_Avanzado4/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -571,6 +575,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0163886A2E4CFD48001D8824 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+		0163886D2E4CFD55001D8824 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/evgenyneu/keychain-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 24.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0163886B2E4CFD48001D8824 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0163886A2E4CFD48001D8824 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		0163886E2E4CFD55001D8824 /* KeychainSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0163886D2E4CFD55001D8824 /* XCRemoteSwiftPackageReference "keychain-swift" */;
+			productName = KeychainSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 016387C22E4CFC23001D8824 /* Project object */;
 }
